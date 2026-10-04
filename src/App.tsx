@@ -6,7 +6,7 @@ import { WorksFilter } from './components/WorksFilter';
 import { WorkCard } from './components/WorkCard';
 import { VideoModal } from './components/VideoModal';
 import { ServicesSection } from './components/ServicesSection';
-import { ProcessSection } from './components/ProcessSection';
+import { GraphicsDesignSection } from './components/GraphicsDesignSection';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
 import { GlowingCursor } from './components/GlowingCursor';
@@ -246,8 +246,8 @@ export default function App() {
       {/* Services Capabilities Section */}
       <ServicesSection onSelectService={(service) => scrollToContact(service)} />
 
-      {/* 4-Step Production Process */}
-      <ProcessSection />
+      {/* Graphics Section */}
+      <GraphicsDesignSection />
 
       {/* Inquiry & Contact Section */}
       <ContactSection preselectedService={selectedServiceForContact} />

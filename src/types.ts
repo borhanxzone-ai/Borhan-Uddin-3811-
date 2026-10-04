@@ -81,7 +81,7 @@ export interface GraphicDesignItem {
   client?: string;
   software: string[];
   metricsOrHighlight?: string;
-  aspectRatio?: '16:9' | '1:1' | '4:5' | '9:16';
+  aspectRatio?: '16:9' | '1:1' | '4:5' | '9:16' | '4:3' | '2:3' | '3:4';
   year?: string;
 }
 

@@ -1,39 +1,37 @@
 import { SiteConfig, ProjectItem, ServiceItem, ProcessStep, GraphicDesignItem } from '../types';
 
 /* =========================================================================================
-   📌 বাংলা নির্দেশিকা (BENGALI EDITING GUIDE):
-   ১. টেক্সট ও টাইটেল পরিবর্তন: 
-      - নিচে `siteConfig` অবজেক্টের মধ্যে headline, subheadline, stats, email পরিবর্তন করুন।
-   ২. প্রজেক্টের ছবি (Thumbnail) পরিবর্তন:
-      - `projectsData` অ্যারের মধ্যে প্রতিটি প্রজেক্টের `thumbnail` ফিল্ডে আপনার ইমেজ লিঙ্ক (URL) দিন।
-      - আপনি Unsplash, Imgur বা আপনার যেকোনো হোস্ট করা ছবির লিংক দিতে পারেন।
-   ৩. ভিডিও লিংক (Video URL) পরিবর্তন:
-      - `videoUrl` এ আপনার MP4 ভিডিও লিঙ্ক অথবা YouTube Embed URL (যেমন: 'https://www.youtube.com/embed/VIDEO_ID') দিন।
-      - `videoType`: 'mp4' অথবা 'youtube' লিখুন।
-   ৪. রিলস/শর্টস (Vertical 9:16 Video):
-      - মোবাইল ফরম্যাটের জন্য `isVertical: true` রাখুন।
-   ৫. ক্লায়েন্ট এবং পরিসংখ্যান (Stats):
-      - `client`, `duration`, `views`, `roas`, `software` ইত্যাদি সহজে এডিট করতে পারেন।
+   📌 PORTFOLIO DATA CONFIGURATION GUIDE:
+   1. Text & Titles:
+      - Edit the `siteConfig` object below for headline, subheadline, bio, stats, and email.
+   2. Project Thumbnails:
+      - In `projectsData`, supply image URLs or YouTube thumbnail URLs for each project.
+   3. Video URLs:
+      - Supply MP4 or YouTube embed links.
+   4. Reels / Shorts (Vertical 9:16 Video):
+      - Set `isVertical: true` for vertical 9:16 mobile format.
+   5. Client and Metrics:
+      - Update client, duration, views, retention, and software tags.
    ========================================================================================= */
 
 // ==========================================
-// 🏢 ১. এজেন্সি এবং সাধারণ টেক্সট কনফিগ (SITE CONFIG)
+// 🏢 1. AGENCY & SITE CONFIGURATION
 // ==========================================
 export const siteConfig: SiteConfig = {
-  // এজেন্সির নাম (Agency Name)
+  // Agency Name
   agencyName: "BORHAN UDDIN",
   
-  // 👤 প্রোফাইল ছবি / লোগো (Profile Avatar / Logo URL)
+  // Profile Avatar / Logo URL
   avatarUrl: "/borhan-dp.jpg",
   
-  // ট্যাগলাইন (Brand Tagline)
+  // Brand Tagline
   brandTagline: "High-End Video Editing & Creative Motion Agency",
   
-  // বর্তমান কাজের প্রাপ্যতা (Work Availability Status)
+  // Work Availability Status
   availabilityStatus: "Available for New Projects (Q2/Q3)",
   isAvailableForHire: true,
 
-  // 👤 বায়ো ডাটা (Creator Bio / Profile)
+  // Creator Bio / Profile
   bio: {
     name: "BORHAN UDDIN",
     role: "Video editor & Motion Designer",
@@ -46,7 +44,7 @@ export const siteConfig: SiteConfig = {
     openToWork: true
   },
 
-  // হিরো সেকশন টেক্সট (Hero Section Content)
+  // Hero Section Content
   hero: {
     badge: "SELECTED WORKS & CASE STUDIES",
     headline: "Transforming raw footage into",
@@ -56,8 +54,7 @@ export const siteConfig: SiteConfig = {
     ctaSecondary: "Book a Discovery Call"
   },
 
-  // 🎬 শোরিল কনফিগারেশন (Featured Showreel Video & Headline)
-  // এখানে আপনি আপনার MP4 বা YouTube Embed ভিডিওর লিংক সহজে পরিবর্তন করতে পারেন
+  // Featured Showreel Video & Headline
   showreel: {
     title: "Showreels",
     badge: "FEATURED WORK",
@@ -66,7 +63,7 @@ export const siteConfig: SiteConfig = {
     videoType: "youtube"
   },
 
-  // যোগাযোগ তথ্য (Contact Details & Social Media Links)
+  // Contact Details & Social Media Links
   contact: {
     email: "borhanxzone@gmail.com",
     whatsapp: "+880 1301-339247",
@@ -83,7 +80,7 @@ export const siteConfig: SiteConfig = {
 };
 
 // ==========================================
-// 🎬 ২. পোর্টফোলিও প্রজেক্টের তালিকা (PROJECTS DATA)
+// 🎬 2. PORTFOLIO PROJECTS DATA
 // ==========================================
 export const projectsData: ProjectItem[] = [
   // ==================== COLUMN 1 (LEFT) - TOP ====================
@@ -118,7 +115,7 @@ export const projectsData: ProjectItem[] = [
     featured: true
   },
 
-  // 🆕 নতুন ভিডিও ১: এসবিএমসি এবং ইউআই মোশন-এর মাঝখানের গ্যাপ ফিলাপ (Column 1)
+  // Featured Commercial Motion (Column 1)
   {
     id: "project-skills-job",
     title: "How Many Skills We Need for Job & Business ?",
@@ -160,7 +157,7 @@ export const projectsData: ProjectItem[] = [
     thumbnail: "https://img.youtube.com/vi/NisDcFX2ui4/maxresdefault.jpg",
     videoUrl: "https://www.youtube.com/embed/NisDcFX2ui4",
     videoType: "youtube",
-    isVertical: true, // 9:16 রিলস ফরম্যাট (মাঝের কলামে থাকবে)
+    isVertical: true, // 9:16 vertical reel format (center column)
     column: 2,
     duration: "0:45",
     stats: {
@@ -212,7 +209,7 @@ export const projectsData: ProjectItem[] = [
     featured: false
   },
 
-  // 🆕 নতুন ভিডিও ২: নাফিস সেলিম স্যার প্রজেক্ট এবং ইউআই মোশন-এর মাঝখানের গ্যাপ ফিলাপ (Column 3)
+  // AI & Motion Synthesis (Column 3)
   {
     id: "project-video-ai",
     title: "Video with AI - Creative Motion",
@@ -285,7 +282,7 @@ export const projectsData: ProjectItem[] = [
     thumbnail: "https://img.youtube.com/vi/JC0tiK7tT5g/maxresdefault.jpg",
     videoUrl: "https://www.youtube.com/embed/JC0tiK7tT5g",
     videoType: "youtube",
-    isVertical: true, // 9:16 রিলস ফরম্যাট (মাঝের কলামে থাকবে)
+    isVertical: true, // 9:16 vertical reel format (center column)
     column: 2,
     duration: "0:50",
     stats: {
@@ -368,7 +365,7 @@ export const projectsData: ProjectItem[] = [
     featured: true
   },
 
-  // 🆕 নতুন রিলস ১: Use of AI এর নিচে রিলস সাইজের ভিডিও (Column 1)
+  // Viral Reel (Column 1)
   {
     id: "project-reel-motion-video",
     title: "Motion Video - Visual Kinetic Reel",
@@ -379,7 +376,7 @@ export const projectsData: ProjectItem[] = [
     thumbnail: "https://img.youtube.com/vi/ecAnNUslwJU/maxresdefault.jpg",
     videoUrl: "https://www.youtube.com/embed/ecAnNUslwJU",
     videoType: "youtube",
-    isVertical: true, // 9:16 রিলস সাইজ
+    isVertical: true, // 9:16 vertical format
     column: 1,
     duration: "0:30",
     stats: {
@@ -410,7 +407,7 @@ export const projectsData: ProjectItem[] = [
     thumbnail: "https://img.youtube.com/vi/qJlp6BbkDQU/maxresdefault.jpg",
     videoUrl: "https://www.youtube.com/embed/qJlp6BbkDQU",
     videoType: "youtube",
-    isVertical: true, // 9:16 রিলস ফরম্যাট (মাঝের কলামে থাকবে)
+    isVertical: true, // 9:16 vertical reel format (center column)
     column: 2,
     duration: "0:40",
     stats: {
@@ -462,7 +459,7 @@ export const projectsData: ProjectItem[] = [
     featured: true
   },
 
-  // 🆕 নতুন রিলস ২: Borhan Creation - Master Edit Showcase এর নিচে রিলস সাইজের ভিডিও (Column 3)
+  // Creative VFX Reel (Column 3)
   {
     id: "project-reel-motion-graphics",
     title: "Motion Graphics - Dynamic VFX Reel",
@@ -473,7 +470,7 @@ export const projectsData: ProjectItem[] = [
     thumbnail: "https://img.youtube.com/vi/ngoF0cXzMi8/maxresdefault.jpg",
     videoUrl: "https://www.youtube.com/embed/ngoF0cXzMi8",
     videoType: "youtube",
-    isVertical: true, // 9:16 রিলস সাইজ
+    isVertical: true, // 9:16 vertical format
     column: 3,
     duration: "0:35",
     stats: {
@@ -495,7 +492,7 @@ export const projectsData: ProjectItem[] = [
 ];
 
 // ==========================================
-// 🛠️ ৩. সার্ভিস সমূহ (SERVICES LIST)
+// 🛠️ 3. SERVICES LIST
 // ==========================================
 export const servicesData: ServiceItem[] = [
   {
@@ -585,7 +582,7 @@ export const servicesData: ServiceItem[] = [
 ];
 
 // ==========================================
-// 🚀 ৪. কাজের পদ্ধতি (PRODUCTION PROCESS)
+// 🚀 4. PRODUCTION PROCESS
 // ==========================================
 export const processSteps: ProcessStep[] = [
   {
@@ -619,104 +616,103 @@ export const processSteps: ProcessStep[] = [
 ];
 
 // ==========================================
-// 🎨 ৫. গ্রাফিক্স ডিজাইন প্রজেক্টসমূহ (GRAPHIC DESIGN WORKS)
-// 📌 নির্দেশিকা: এখানে ১ থেকে ৮ নম্বর সিরিয়াল অনুযায়ী ৮টি গ্রাফিক্স ডিজাইন পোস্ট সাজানো আছে।
+// 🎨 5. GRAPHIC DESIGN WORKS (8 SHOWCASE ITEMS)
 // ==========================================
 export const graphicsDesignData: GraphicDesignItem[] = [
-  // ১নং গ্রাফিক্স ডিজাইন (Graphics 1)
+  // Graphics Showcase 1: Burger Creative
   {
     id: "graphic-1",
-    title: "Graphics 1",
-    category: "thumbnail",
-    categoryLabel: "গ্রাফিক্স ১",
-    imageUrl: "/graphic1.jpg",
-    description: "Creative Graphics Design - Graphics 1",
-    software: ["Photoshop", "Illustrator"],
-    aspectRatio: "16:9",
-    year: "2024"
-  },
-  // ২নং গ্রাফিক্স ডিজাইন (Graphics 2)
-  {
-    id: "graphic-2",
-    title: "Graphics 2",
-    category: "poster",
-    categoryLabel: "গ্রাফিক্স ২",
-    imageUrl: "/graphic2.jpg",
-    description: "Creative Graphics Design - Graphics 2",
-    software: ["Photoshop", "Illustrator"],
-    aspectRatio: "4:5",
-    year: "2024"
-  },
-  // ৩নং গ্রাফিক্স ডিজাইন (Graphics 3)
-  {
-    id: "graphic-3",
-    title: "Graphics 3",
+    title: "Burger Social Ad - Bold & Tasty",
     category: "social-creative",
-    categoryLabel: "গ্রাফিক্স ৩",
-    imageUrl: "/graphic3.jpg",
-    description: "Creative Graphics Design - Graphics 3",
-    software: ["Photoshop", "Illustrator"],
-    aspectRatio: "16:9",
-    year: "2024"
-  },
-  // ৪নং গ্রাফিক্স ডিজাইন (Graphics 4)
-  {
-    id: "graphic-4",
-    title: "Graphics 4",
-    category: "thumbnail",
-    categoryLabel: "গ্রাফিক্স ৪",
-    imageUrl: "/graphic4.jpg",
-    description: "Creative Graphics Design - Graphics 4",
-    software: ["Photoshop", "Illustrator"],
-    aspectRatio: "16:9",
-    year: "2024"
-  },
-  // ৫নং গ্রাফিক্স ডিজাইন (Graphics 5)
-  {
-    id: "graphic-5",
-    title: "Graphics 5",
-    category: "manipulation",
-    categoryLabel: "গ্রাফিক্স ৫",
-    imageUrl: "/graphic5.jpg",
-    description: "Creative Graphics Design - Graphics 5",
-    software: ["Photoshop", "Illustrator"],
-    aspectRatio: "16:9",
-    year: "2024"
-  },
-  // ৬নং গ্রাফিক্স ডিজাইন (Graphics 6)
-  {
-    id: "graphic-6",
-    title: "Graphics 6",
-    category: "branding",
-    categoryLabel: "গ্রাফিক্স ৬",
-    imageUrl: "/graphic6.jpg",
-    description: "Creative Graphics Design - Graphics 6",
+    categoryLabel: "Food & Beverage",
+    imageUrl: "/graphic1.jpg",
+    description: "Gourmet juicy burger social ad with dynamic typography, discount badge (Up to 20% OFF), and direct call-to-action.",
     software: ["Photoshop", "Illustrator"],
     aspectRatio: "1:1",
     year: "2024"
   },
-  // ৭নং গ্রাফিক্স ডিজাইন (Graphics 7)
+  // Graphics Showcase 2: HR Royal Wardrobe
   {
-    id: "graphic-7",
-    title: "Graphics 7",
+    id: "graphic-2",
+    title: "HR Royal Wardrobe - Furniture Ad",
     category: "poster",
-    categoryLabel: "গ্রাফিক্স ৭",
-    imageUrl: "/graphic7.jpg",
-    description: "Creative Graphics Design - Graphics 7",
+    categoryLabel: "Furniture & Decor",
+    imageUrl: "/graphic2.jpg",
+    description: "Elegant 3-door mirrored wardrobe showcase with feature highlights, storage layout, and promotional pricing (৳45,500).",
     software: ["Photoshop", "Illustrator"],
-    aspectRatio: "4:5",
+    aspectRatio: "4:3",
     year: "2024"
   },
-  // ৮নং গ্রাফিক্স ডিজাইন (Graphics 8)
+  // Graphics Showcase 3: HK-3800 Keyboard & Mouse Combo
+  {
+    id: "graphic-3",
+    title: "HK-3800 Keyboard & Mouse Combo",
+    category: "thumbnail",
+    categoryLabel: "E-Commerce Tech",
+    imageUrl: "/graphic3.jpg",
+    description: "Futuristic tech hardware product ad featuring 2.4GHz wireless keyboard and ergonomic mouse with neon cyan accents ($19.99 / ৳1,499).",
+    software: ["Photoshop", "Illustrator"],
+    aspectRatio: "1:1",
+    year: "2024"
+  },
+  // Graphics Showcase 4: Vortex-Z Runner
+  {
+    id: "graphic-4",
+    title: "Vortex-Z Runner - Athletic Shoes",
+    category: "social-creative",
+    categoryLabel: "Footwear & Sports",
+    imageUrl: "/graphic4.jpg",
+    description: "High-energy lime green runner shoe commercial creative with floating lighting effects and special discount offer (৳3,419).",
+    software: ["Photoshop", "Illustrator"],
+    aspectRatio: "1:1",
+    year: "2024"
+  },
+  // Graphics Showcase 5: HR X-Book Pro
+  {
+    id: "graphic-5",
+    title: "HR X-Book Pro - Core i5 Laptop",
+    category: "poster",
+    categoryLabel: "Computing & Tech",
+    imageUrl: "/graphic5.jpg",
+    description: "Sleek professional laptop promotional banner with Core i5 specs, 16GB RAM, Windows 11 callouts, and price tag (৳45,500).",
+    software: ["Photoshop", "Illustrator"],
+    aspectRatio: "1:1",
+    year: "2024"
+  },
+  // Graphics Showcase 6: Ostad 5 Software
+  {
+    id: "graphic-6",
+    title: "Ostad - 5 Software for Work-Life",
+    category: "branding",
+    categoryLabel: "Educational / Tech",
+    imageUrl: "/graphic6.jpg",
+    description: "Clean modern carousel guide cover: '5 software to make work-life easier' featuring Google, Slack, and Office integration icons.",
+    software: ["Photoshop", "Illustrator"],
+    aspectRatio: "1:1",
+    year: "2024"
+  },
+  // Graphics Showcase 7: Arkive Skincare
+  {
+    id: "graphic-7",
+    title: "Arkive - Your Skin Your Glow",
+    category: "manipulation",
+    categoryLabel: "Beauty & Cosmetics",
+    imageUrl: "/graphic7.jpg",
+    description: "Luxury purple 3D podium product manipulation showcase for Arkive 3-in-1 skincare daily essentials combo (৳999).",
+    software: ["Photoshop", "Illustrator"],
+    aspectRatio: "2:3",
+    year: "2024"
+  },
+  // Graphics Showcase 8: Wireless Lavalier Mic Kit
   {
     id: "graphic-8",
-    title: "Graphics 8",
+    title: "Next-Gen Wireless Lavalier Mic Kit",
     category: "social-creative",
-    categoryLabel: "গ্রাফিক্স ৮",
+    categoryLabel: "Audio Gear",
     imageUrl: "/graphic8.jpg",
-    description: "Creative Graphics Design - Graphics 8",
+    description: "Commercial ad for dual wireless transmitter lapel mic kit with wind noise reduction and multi-device receiver (৳4,200).",
     software: ["Photoshop", "Illustrator"],
-    aspectRatio: "16:9",
+    aspectRatio: "1:1",
     year: "2024"
   }
 ];
